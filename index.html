@@ -23,12 +23,14 @@
         <p class="title">Dino Duels</p>
         <div class="playerSide">
             <p id="user-name"></p>
-            <div class="playerOptions">
-                <button class="btn btn-primary" id="rock">Dino</button>
-                <button class="btn btn-primary" id="paper">Leaf</button>
-                <button class="btn btn-primary" id="scissors">Claws
-                    
-                </button>
+            <p id="roundNumber">Round: 1</p>
+            <p id="userScore">User Score: 0</p>
+            <p id="computerScore">Computer Score: 0</p>
+            <p id="result"></p>
+            <div class="playerOptions d-flex justify-content-center gap-3">
+                <button class="btn btn-success btn-lg" onclick="btnRock()">Dino</button>
+                <button class="btn btn-warning btn-lg" onclick="btnPaper()">Leaf</button>
+                <button class="btn btn-danger btn-lg" onclick="btnScissors()">Claws</button>
         </div>
 
     </main>
